@@ -1,0 +1,54 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    @apply bg-ivory-50 text-charcoal-800 font-sans antialiased;
+  }
+  h1, h2, h3, h4 {
+    @apply font-serif;
+  }
+  :focus-visible {
+    @apply outline-none ring-2 ring-sage-400 ring-offset-2 ring-offset-ivory-50;
+  }
+}
+
+@layer components {
+  .container-px {
+    @apply px-5 sm:px-6 lg:px-10;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-medium tracking-wide transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-primary {
+    @apply btn bg-charcoal-900 text-ivory-50 hover:bg-charcoal-700;
+  }
+  .btn-secondary {
+    @apply btn bg-ivory-100 text-charcoal-800 border border-charcoal-100 hover:bg-ivory-200;
+  }
+  .btn-accent {
+    @apply btn bg-sage-500 text-white hover:bg-sage-600;
+  }
+  .btn-whatsapp {
+    @apply btn bg-[#25D366] text-charcoal-900 hover:bg-[#1ebe5a];
+  }
+  .input {
+    @apply w-full rounded-none border border-charcoal-100 bg-white px-4 py-3 text-sm text-charcoal-800 placeholder:text-charcoal-400 focus:border-sage-400 focus:ring-0;
+  }
+  .label {
+    @apply mb-1.5 block text-xs font-medium uppercase tracking-wide2 text-charcoal-500;
+  }
+  .eyebrow {
+    @apply text-xs uppercase tracking-wide2 text-sage-500;
+  }
+  .card {
+    @apply bg-white border border-charcoal-100/70 shadow-card;
+  }
+}
